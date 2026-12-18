@@ -1,19 +1,8 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { FaXTwitter, FaInstagram, FaFacebookF, FaLinkedinIn } from 'react-icons/fa6';
 import { features, stats, teamMembers } from '../../assets/dummydata';
 
-const About = () => {
-  const [hoveredStat, setHoveredStat] = useState(null);
-
-  return (
-    animate = {{
-      background: [
-        'linear-gradient(45deg, #3c2a21 0%, #1a120b 50%, #3c2a21 100%)',
-        'linear-gradient(45deg, #3c2a21 0%, #1a120b 80%, #3c2a21 100%)',
-        'linear-gradient(45deg, #3c2a21 0%, #1a120b 50%, #3c2a21 100%)'
-      ]
-  }
-} transition = {{ duration: 6, repeat: Infinity }} />
+ />
 
 
 {
